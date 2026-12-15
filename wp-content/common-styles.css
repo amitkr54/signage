@@ -46,9 +46,8 @@ img.emoji {
     font-display: fallback;
 }
 
-/* Dropdown Icon Fix */
-.menu-item-has-children > .menu-link::after,
-.ast-menu-toggle::after {
+/* Dropdown Icon Fix (desktop menu links only; Astra already renders the mobile toggle chevron via ::before) */
+.menu-item-has-children > .menu-link::after {
     font-family: "Astra" !important;
     content: "\e900" !important;
     display: inline-block;
