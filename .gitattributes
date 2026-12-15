@@ -1,10 +1,8 @@
-*.jpg filter=lfs diff=lfs merge=lfs -text
-*.jpeg filter=lfs diff=lfs merge=lfs -text
-*.png filter=lfs diff=lfs merge=lfs -text
-*.webp filter=lfs diff=lfs merge=lfs -text
-*.gif filter=lfs diff=lfs merge=lfs -text
-# Keep site logo/favicon images as regular Git files (not LFS)
-/favicon.png -filter -diff -merge
-/apple-touch-icon.png -filter -diff -merge
-/wp-content/uploads/2026/06/signora-logo.png -filter -diff -merge
-/wp-content/uploads/favicon_io/*.png -filter -diff -merge
+# All website assets (including images) are stored directly in Git.
+# Git LFS is disabled so Cloudflare Pages can clone and deploy without LFS downloads.
+*.jpg -filter -diff -merge -text
+*.jpeg -filter -diff -merge -text
+*.png -filter -diff -merge -text
+*.webp -filter -diff -merge -text
+*.gif -filter -diff -merge -text
+*.ico -filter -diff -merge -text
