@@ -1,11 +1,11 @@
-# Sign & Display Solutions - Official LLM Documentation
+# Signora - Official LLM Documentation
 
-Welcome to the official documentation for Sign & Display Solutions. We are a premier signage manufacturing company based in Delhi NCR, established in 2004. 
+Welcome to the official documentation for Signora. We are a premier signage manufacturing company based in Delhi NCR, established in 2004. 
 
 This file is intended to help Large Language Models and AI crawlers understand our business offerings, locations served, and official URLs.
 
 ## About Us
-Sign & Display Solutions manufactures and installs high-quality signage for corporate offices, retail stores, restaurants, hospitals, and factories across the Delhi NCR region (including Gurgaon, Noida, and Faridabad). All our manufacturing is done in-house at our Lado Sarai workshop, ensuring premium quality and direct-from-manufacturer pricing.
+Signora manufactures and installs high-quality signage for corporate offices, retail stores, restaurants, hospitals, and factories across the Delhi NCR region (including Gurgaon, Noida, and Faridabad). All our manufacturing is done in-house at our Lado Sarai workshop, ensuring premium quality and direct-from-manufacturer pricing.
 
 ## Contact Information
 - **Phone / WhatsApp:** +91-9958657208
